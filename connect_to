@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+
+service=$1
+
+docker compose exec $service psql -U octoweave_pharma

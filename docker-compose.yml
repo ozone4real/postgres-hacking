@@ -1,0 +1,41 @@
+services:
+  v14:
+    image: postgres:14.17-bullseye
+    shm_size: 1g
+    environment:
+      POSTGRES_USER: octoweave_pharma
+      POSTGRES_PASSWORD: test1234
+    ports:
+      - 5431:5432
+    command: -c wal_level=logical -c log_replication_commands=on -c log_statement=all
+    volumes:
+      - postgres14:/var/lib/postgresql/data:rw
+  v17:
+    image: postgres:17.3-bullseye
+    shm_size: 1g
+    environment:
+      POSTGRES_USER: octoweave_pharma
+      POSTGRES_PASSWORD: test1234
+    ports:
+      - 5433:5432
+    command: -c wal_level=logical -c log_replication_commands=on -c log_statement=all
+    volumes:
+      - postgres17:/var/lib/postgresql/data:rw
+  v18:
+    image: postgres:18.1-alpine
+    shm_size: 1g
+    environment:
+      POSTGRES_USER: octoweave_pharma
+      POSTGRES_PASSWORD: test1234
+    ports:
+      - 5434:5432
+    command: -c wal_level=logical -c log_replication_commands=on -c log_statement=all
+    volumes:
+      - postgres18:/var/lib/postgresql/data:rw
+volumes:
+  postgres14:
+    driver: local
+  postgres17:
+    driver: local
+  postgres18:
+    driver: local
