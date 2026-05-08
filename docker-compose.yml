@@ -3,7 +3,7 @@ services:
     image: postgres:14.17-bullseye
     shm_size: 1g
     environment:
-      POSTGRES_USER: octoweave_pharma
+      POSTGRES_USER: test_db
       POSTGRES_PASSWORD: test1234
     ports:
       - 5431:5432
@@ -14,7 +14,7 @@ services:
     image: postgres:17.3-bullseye
     shm_size: 1g
     environment:
-      POSTGRES_USER: octoweave_pharma
+      POSTGRES_USER: test_db
       POSTGRES_PASSWORD: test1234
     ports:
       - 5433:5432
@@ -25,7 +25,7 @@ services:
     image: postgres:18.1-alpine
     shm_size: 1g
     environment:
-      POSTGRES_USER: octoweave_pharma
+      POSTGRES_USER: test_db
       POSTGRES_PASSWORD: test1234
     ports:
       - 5434:5432

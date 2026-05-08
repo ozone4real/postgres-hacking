@@ -2,4 +2,4 @@
 
 service=$1
 
-docker compose exec $service psql -U octoweave_pharma
+docker compose exec $service psql -U test_db
